@@ -8,10 +8,11 @@
 
 ## 下载 v1.1.0（Windows 10 / 11 · x64）
 
+> 从 v1.1.0 起只提供 **Windows 安装版**，不再上传绿色便携版。每次更新都会在 [CHANGELOG](https://github.com/charayzhang/Veylo/blob/main/CHANGELOG.md) 与 Release 说明中记录。
+
 | 版本 | 下载 | 说明 |
 | --- | --- | --- |
 | 安装版（推荐） | [Veylo-1.1.0-Setup.exe](https://github.com/charayzhang/Veylo-Releases/releases/download/v1.1.0/Veylo-1.1.0-Setup.exe) | 约 117 MB，自动创建快捷方式，支持 .xmind 关联与单实例文件转交 |
-| 绿色便携版 | [Veylo-1.1.0-portable.exe](https://github.com/charayzhang/Veylo-Releases/releases/download/v1.1.0/Veylo-1.1.0-portable.exe) | 约 106 MB，下载即用，无需安装 |
 
 > 安装包暂未做商业代码签名。首次运行若 Windows SmartScreen 提示“已保护你的电脑”，请点“更多信息 → 仍要运行”。
 
