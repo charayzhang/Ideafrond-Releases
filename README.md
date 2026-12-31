@@ -1,33 +1,25 @@
-# Veylo 枝间 · 思维导图 — 版本发布
+# 思绘 · Ideafrond — 版本发布
 
-这是 **Veylo（枝间）** 的公开版本发布仓库：只存放安装包、更新说明与下载入口，源代码保存在私人仓库中。
+[Ideafrond（思绘）](https://ruirui.work/ideafrond/) 是一款本地优先、兼容 XMind 的 Windows 桌面思维导图软件：7 种结构、8 套主题，支持 LaTeX 公式、主题插图、局部富文本、像 XMind 一样的多文档标签，以及通过本地 MCP 让 OpenCode、ChatGPT 桌面版、Codex 等 AI 客户端直接读写导图。
 
-- 产品官网与介绍：[ruirui.work/veylo](https://ruirui.work/veylo/)
-- 最新版本下载：[Releases · latest](https://github.com/charayzhang/Veylo-Releases/releases/latest)
-- 更新说明：[Releases](https://github.com/charayzhang/Veylo-Releases/releases)
+- 官网与下载页：<https://ruirui.work/ideafrond/>
+- 最新版本：<https://github.com/charayzhang/Ideafrond-Releases/releases/latest>
+- 源码仓库（私人）：`charayzhang/Ideafrond`
 
-## 下载 v1.1.0（Windows 10 / 11 · x64）
+## 下载与安装
 
-> 从 v1.1.0 起只提供 **Windows 安装版**，不再上传绿色便携版。每次更新都会在 [CHANGELOG](https://github.com/charayzhang/Veylo/blob/main/CHANGELOG.md) 与 Release 说明中记录。
+- 仅提供 **Windows 安装版**：`Ideafrond-<version>-Setup.exe`（Windows 10 / 11 x64）。
+- 双击安装即可创建桌面与开始菜单快捷方式（「思绘思维导图」）；升级时保留本地导图、标签页与设置。
+- 从旧品牌「枝间 · Veylo」升级到 v1.4.0 时，首次启动会自动把 `%APPDATA%\枝间思维导图` 的数据迁移到 `%APPDATA%\思绘思维导图`。
+- 安装包暂未做商业代码签名；首次运行若 Windows SmartScreen 提示“已保护你的电脑”，请点“更多信息 → 仍要运行”。
 
-| 版本 | 下载 | 说明 |
-| --- | --- | --- |
-| 安装版（推荐） | [Veylo-1.1.0-Setup.exe](https://github.com/charayzhang/Veylo-Releases/releases/download/v1.1.0/Veylo-1.1.0-Setup.exe) | 约 117 MB，自动创建快捷方式，支持 .xmind 关联与单实例文件转交 |
+> 历史版本（v1.3.0 及更早）仍保留旧品牌「枝间 · Veylo」与旧文件名 `Veylo-<version>-Setup.exe`，GitHub 旧仓库链接会自动跳转到这里。
 
-> 安装包暂未做商业代码签名。首次运行若 Windows SmartScreen 提示“已保护你的电脑”，请点“更多信息 → 仍要运行”。
+## 近期版本
 
-## v1.1.0 更新亮点
+- **v1.4.0**（2026-12-31）品牌焕新为「思绘 · Ideafrond」：安装包更名为 `Ideafrond-1.4.0-Setup.exe`，数据目录自动迁移，MCP 工具前缀更新为 `ideafrond_*`。
+- **v1.3.0**（2026-12-30）多文档标签：编辑器底部标签栏同时打开多张导图，各自保留撤销历史与画布视图。
+- **v1.2.0**（2026-12-29）AI 接入（本地 MCP）：14 个工具，默认「修改前确认」，支持 OpenCode、ChatGPT 桌面版与 Codex。
+- **v1.1.0**（2026-12-29）LaTeX 公式、主题插图、局部富文本、可拖动关联线标签、检查更新与浅色标题栏。
 
-- LaTeX 公式（实时预览、导出 PNG / SVG 清晰）
-- 主题插图（自动压缩到 900px 内，随图导出并写入 XMind resources）
-- 局部加粗与斜体（选中部分文字后 Ctrl+B / Ctrl+I）
-- 软件内「我的导图」文档库，不再包含营销首页
-- 关联线标签自动避让主题并可自由拖动
-- 启动自动检查更新、顶部新版本提示与下载弹窗
-- 固定的浅色标题栏
-
-更早版本与完整说明见 [Releases](https://github.com/charayzhang/Veylo-Releases/releases)。
-
-## 数据与隐私
-
-导图只保存在你的电脑上（`%APPDATA%\枝间思维导图`），不需要账号，离线可用。软件只在检查更新时请求本仓库的 Releases API，不会上传任何导图内容。
+完整更新说明见每个 Release 页面；本仓库只公开安装包与更新说明，源码不公开。
